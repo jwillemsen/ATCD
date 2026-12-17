@@ -22,7 +22,7 @@ public:
 
   int svc () override;
 
-  virtual int put (Test::Echo_ptr echoptr);
+  int put (Test::Echo_ptr echoptr) override;
 
   virtual int put (ACE_Message_Block *mb,
                    ACE_Time_Value *tv = nullptr);

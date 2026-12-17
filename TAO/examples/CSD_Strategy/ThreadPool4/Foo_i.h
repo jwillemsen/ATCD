@@ -42,13 +42,13 @@ class Foo_i : public virtual POA_Foo
         char const * message
       ) override;
 
-    virtual void test_fixed_array_arg (
+    void test_fixed_array_arg (
         const ::Fixed_Array message
-      );
+      ) override;
 
-    virtual void test_var_array_arg (
+    void test_var_array_arg (
         const ::Var_Array messages
-      );
+      ) override;
 
     void test_bounded_var_size_arg (
         const ::Bounded_Var_Size & message
